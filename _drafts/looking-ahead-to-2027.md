@@ -6,6 +6,8 @@ date: 2026-12-30 09:00:00 -0500
 categories: [AI, Software Engineering]
 tags: [ai, software-engineering, agentic-ai, careers, predictions]
 description: "The dated predictions that AI would replace programmers have come due and missed. What I actually saw in 2026 was quieter: the hype cooled and the work started. Here's what I expect from 2027."
+thumbnail-img: /assets/img/looking-ahead-to-2027.png
+thumbnail-dimensions: "width: 600px; max-width: 100%; height: auto;"
 ---
 
 All year I kept hearing that the end was close. The next model would change everything. Developers had a year left, maybe two. Learn something else.
@@ -17,6 +19,11 @@ That isn't denial. I use these tools every day, I teach workshops on them at [Ce
 I'm not a doomer. I'm also not claiming nothing will change. History says innovation creates opportunity, and I expect this wave to do the same. But that opportunity has never been spread evenly; it has always gone to the people who adapt.
 
 So before making any predictions of my own, I went back and checked the old ones.
+
+<figure class="post-figure">
+  <img src="/assets/img/looking-ahead-to-2027.png" alt="A developer with graying hair and glasses sits at a desk at sunset, chin in hand, looking out a window. Torn paper notes on the wall to the left quote old predictions: &quot;A Mid-Level Engineer by 2025,&quot; &quot;90% of Code by March 2026,&quot; and &quot;Most Developers Not Coding by June 2026,&quot; each stamped MISSED, plus &quot;The Last Program You&#39;ll Ever Write (1981).&quot; The monitor shows code beside a checklist: Plan, Define, Build (with AI), Review, Iterate, all checked." />
+  <figcaption class="fig-caption">The predictions on the wall came due and missed, while the day-to-day work of planning, building, and reviewing kept going.</figcaption>
+</figure>
 
 ## The scoreboard
 
