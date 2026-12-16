@@ -2,7 +2,7 @@
 layout: post
 title: "I Keep Hearing It. I Don't See It."
 subtitle: "The next model was supposed to change everything. A look back at 2026, and what I expect from 2027."
-date: 2026-12-30 09:00:00 -0500
+date: 2026-12-16 09:00:00 -0500
 categories: [AI, Software Engineering]
 tags: [ai, software-engineering, agentic-ai, careers, predictions]
 description: "The dated predictions that AI would replace programmers have come due and missed. What I actually saw in 2026 was quieter: the hype cooled and the work started. Here's what I expect from 2027."
